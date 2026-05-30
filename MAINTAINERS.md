@@ -1,16 +1,24 @@
 # Maintainers
 
-## Tom Bruno
+## Lead Maintainer
 
-- **Role:** Creator, lead maintainer
-- **GitHub:** [@tombruno-korext](https://github.com/tombruno-korext)
-- **Contact:** maintainers@korext.com
-- **Areas:** schema design, registry curation, tool integrations, release management
+**Tom Bruno**
+Founder, Korext
 
-Tom is the creator of Korext Open Source and Founder of [Korext](https://korext.com), the commercial governance platform that enforces these standards inside regulated industries.
+- GitHub: [@tombruno-korext](https://github.com/tombruno-korext)
+- LinkedIn: [linkedin.com/in/tbrunoh](https://linkedin.com/in/tbrunoh)
+- Contact: [maintainers@korext.com](mailto:maintainers@korext.com)
 
-### Education
+## Contributing
 
-- MEng in AI/ML, Robotics, and Controls (UC Berkeley)
-- MS in Innovation and Entrepreneurship (HEC Paris)
-- BS in Digital Technology, Design, and Innovation (Technological University Dublin)
+We welcome community contributors and maintainers. To get involved:
+
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines specific to this project.
+
+2. Browse open issues for tasks labeled `good first issue` or `help wanted`.
+
+3. To discuss becoming a reviewer or maintainer, email maintainers@korext.com.
+
+## Full Team
+
+See [oss.korext.com/team](https://oss.korext.com/team)
